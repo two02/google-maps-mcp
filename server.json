@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.two02/google-maps-mcp",
+  "title": "GeoScraper Google Maps",
+  "description": "Search Google Maps businesses, inspect places and reviews, and export bulk lead datasets.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.geoscraper.net/api",
+  "repository": {
+    "url": "https://github.com/two02/google-maps-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.geoscraper.net/mcp",
+      "headers": [
+        {
+          "name": "X-Berserker-Token",
+          "description": "GeoScraper API key from https://www.geoscraper.net/dashboard/api",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
